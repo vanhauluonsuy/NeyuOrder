@@ -1,0 +1,36 @@
+
+> Task :compileJava
+C:\Users\luuva\OneDrive\Máy tính\NeyuOrder\src\main\java\vanhauluonsuy\neyuOrder\hooks\impl\UniversalEconomyHandler.java:4: error: package net.rosewood.playerpoints does not exist
+import net.rosewood.playerpoints.PlayerPoints;
+                                ^
+C:\Users\luuva\OneDrive\Máy tính\NeyuOrder\src\main\java\vanhauluonsuy\neyuOrder\hooks\impl\UniversalEconomyHandler.java:5: error: package net.rosewood.playerpoints does not exist
+import net.rosewood.playerpoints.PlayerPointsAPI;
+                                ^
+C:\Users\luuva\OneDrive\Máy tính\NeyuOrder\src\main\java\vanhauluonsuy\neyuOrder\hooks\impl\UniversalEconomyHandler.java:14: error: cannot find symbol
+    private PlayerPointsAPI pointsAPI;
+            ^
+  symbol:   class PlayerPointsAPI
+  location: class UniversalEconomyHandler
+C:\Users\luuva\OneDrive\Máy tính\NeyuOrder\src\main\java\vanhauluonsuy\neyuOrder\hooks\impl\UniversalEconomyHandler.java:29: error: cannot find symbol
+        pointsAPI = PlayerPoints.getInstance().getAPI();
+                    ^
+  symbol:   variable PlayerPoints
+  location: class UniversalEconomyHandler
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+4 errors
+
+> Task :compileJava FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+BUILD FAILED in 10s
+1 actionable task: 1 executed

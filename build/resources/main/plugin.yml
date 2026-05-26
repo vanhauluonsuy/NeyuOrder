@@ -1,0 +1,10 @@
+name: NeyuOrder
+version: 1.0-SNAPSHOT
+main: vanhauluonsuy.neyuOrder.NeyuOrder
+api-version: '1.21'
+depend: [Vault]
+softdepend: [PlayerPoints, MMOItems]
+commands:
+  order:
+    description: Main order command
+    aliases: [orders, neyuorder]

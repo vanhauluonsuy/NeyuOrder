@@ -1,0 +1,24 @@
+# NeyuOrder Configuration
+database:
+  type: SQLITE # SQLITE or MYSQL (MySQL to be implemented)
+  mysql:
+    host: localhost
+    port: 3306
+    database: minecraft
+    username: root
+    password: ''
+
+integrations:
+  vault: true
+  playerpoints: true
+  mmoitems:
+    enabled: true
+    # Folder paths or file paths for MMOItems definitions
+    orderable-files:
+      - "plugins/MMOItems/item/greataxe.yml"
+      - "plugins/MMOItems/item/sword.yml"
+
+settings:
+  order-expiration-days: 7
+  tax-percentage: 5.0
+  max-orders-per-player: 5

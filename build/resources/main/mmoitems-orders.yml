@@ -1,0 +1,14 @@
+# MMOItems Orderable List
+# Format:
+# - TYPE: ID
+#   DISPLAY_NAME: "Optional display name"
+#   LORE: ["Optional lore"]
+
+orders:
+  - SWORD: "EXCALIBUR"
+    DISPLAY_NAME: "&eGươm Ánh Sáng"
+    LORE:
+      - "&7Vũ khí huyền thoại"
+  - CONSUMABLE: "HEALTH_POTION"
+    DISPLAY_NAME: "&cThuốc Hồi Máu"
+  - ARMOR: "DRAGON_CHESTPLATE"

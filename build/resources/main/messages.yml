@@ -1,0 +1,11 @@
+# Localization
+messages:
+  prefix: '&8[&6NeyuOrder&8] &r'
+  no-permission: '&cYou do not have permission to do this!'
+  order-created: '&aSuccessfully created an order for %amount% %item% at %price% each!'
+  insufficient-funds: '&cYou do not have enough %currency%!'
+  order-fulfilled: '&aYou have fulfilled %player%''s order and received %reward%!'
+  order-collected: '&aSuccessfully collected %amount% %item% from your order!'
+  order-cancelled: '&eSuccessfully cancelled your order.'
+  invalid-amount: '&cPlease enter a valid amount!'
+  invalid-price: '&cPlease enter a valid price!'
