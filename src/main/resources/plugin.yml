@@ -4,6 +4,8 @@ main: vanhauluonsuy.neyuOrder.NeyuOrder
 api-version: '1.21'
 depend: [Vault]
 softdepend: [PlayerPoints, MMOItems]
+description: NeyuAPI
+website: https://github.com/vanhauluonsuy
 commands:
   order:
     description: Main order command
